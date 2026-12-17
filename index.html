@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>셀러 마진 계산기 · SEO/GEO 자가진단 | 노드윅스 · 픽셀공방</title>
+<title>셀러 마진 계산기 · SEO/GEO 자가진단 | 레버 · 픽셀공방</title>
 <meta name="description" content="1인 셀러를 위한 무료 도구. 판매가·원가·수수료·광고비로 개당 순이익과 손익분기 ROAS, 목표 마진 기준 권장 판매가를 계산하고, 쇼핑몰 SEO·GEO(AI 검색) 10항목을 100점으로 자가진단합니다. 입력값은 브라우저 밖으로 나가지 않습니다.">
 <meta name="theme-color" content="#4f46e5">
 <meta property="og:type" content="website">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%234f46e5'/%3E%3Cpath d='M16 6l8 4.5v9L16 24l-8-4.5v-9L16 6z' fill='%23fff' opacity='.92'/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"셀러 마진 계산기 · SEO/GEO 자가진단","description":"판매가·원가·수수료·광고비로 개당 순이익, 마진율, 손익분기 ROAS, 목표 마진 기준 권장 판매가를 계산하고 쇼핑몰 SEO·GEO 10항목을 100점으로 진단하는 무료 웹 도구.","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"노드윅스 · 픽셀공방"}}
+{"@context":"https://schema.org","@type":"WebApplication","name":"셀러 마진 계산기 · SEO/GEO 자가진단","description":"판매가·원가·수수료·광고비로 개당 순이익, 마진율, 손익분기 ROAS, 목표 마진 기준 권장 판매가를 계산하고 쇼핑몰 SEO·GEO 10항목을 100점으로 진단하는 무료 웹 도구.","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"provider":{"@type":"Organization","name":"레버 · 픽셀공방"}}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -385,7 +385,7 @@
   <div class="wrap topbar-inner">
     <span class="brand">
       <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6d63ff"/><stop offset="1" stop-color="#10a97e"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#bg1)"/><path d="M16 7l7.5 4.2v8.6L16 24l-7.5-4.2v-8.6L16 7z" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 11.2L16 15.4l7.5-4.2M16 15.4V24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" opacity=".8"/></svg>
-      <span>노드윅스</span><span class="brand-sub">· 픽셀공방</span>
+      <span>레버</span><span class="brand-sub">· 픽셀공방</span>
     </span>
     <span class="topbar-spacer"></span>
     <button class="theme-btn" id="theme-btn" type="button" aria-label="다크 모드로 전환">
@@ -769,10 +769,10 @@
 <footer>
   <div class="wrap foot">
     <div>
-      <span class="brand">노드윅스 · 픽셀공방</span>
+      <span class="brand">레버 · 픽셀공방</span>
       <p style="margin-top:8px">이 도구는 셀러의 판단을 돕는 참고용 계산기입니다. 실제 정산 금액은 플랫폼 정책과 계약 조건에 따라 달라질 수 있습니다. 개인정보를 수집하지 않으며, 모든 계산은 방문자의 브라우저에서만 실행됩니다.</p>
     </div>
-    <div>© 2026 노드윅스 · 픽셀공방</div>
+    <div>© 2026 레버 · 픽셀공방</div>
   </div>
 </footer>
 
@@ -1213,7 +1213,7 @@
       '손익분기 ROAS ' + (isFinite(r.beRoas) ? (Math.round(r.beRoas * 100) / 100).toFixed(2) + '배' : '달성 불가'),
       '목표 마진 ' + (Math.round(r.targetMargin * 10) / 10) + '% 권장 판매가 ' + (r.recommended ? NW.won(r.recommended) : '구조 조정 필요'),
       '월 ' + r.qty + '개 판매 시 순이익 ' + NW.won(r.monthly),
-      '— 노드윅스 · 픽셀공방 마진 계산기'
+      '— 레버 · 픽셀공방 마진 계산기'
     ];
     copyText(lines.join('\n'), '계산 결과를 복사했습니다');
   });
@@ -1304,7 +1304,7 @@
     } else {
       lines.push('10개 항목 모두 충족. 리뷰 수와 AI 검색 인용 여부만 주기적으로 확인하세요.');
     }
-    lines.push('— 노드윅스 · 픽셀공방 SEO·GEO 자가진단');
+    lines.push('— 레버 · 픽셀공방 SEO·GEO 자가진단');
     copyText(lines.join('\n'), '진단 결과를 복사했습니다');
   });
 
