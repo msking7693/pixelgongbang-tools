@@ -325,7 +325,7 @@
   .cta-head { text-align: center; margin-bottom: 20px; }
   .cta-head h2 { font-size: clamp(20px, 2.6vw, 26px); font-weight: 800; letter-spacing: -0.03em; }
   .cta-head p { color: var(--muted); font-size: 14px; margin-top: 8px; }
-  .cta-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .cta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
   .cta-card { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; box-shadow: var(--shadow); display: flex; flex-direction: column; }
   .cta-card::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; border-radius: var(--radius) var(--radius) 0 0; background: linear-gradient(90deg, var(--accent), #10a97e); }
   .cta-tag { font-size: 11.5px; font-weight: 700; color: var(--accent); letter-spacing: .03em; }
@@ -707,9 +707,25 @@
     <section class="cta-wrap" aria-labelledby="cta-title">
       <div class="cta-head">
         <h2 id="cta-title">점검에서 끝내지 말고, 매출로 바꾸세요</h2>
-        <p>자가진단으로 부족한 부분을 확인했다면, 진단 리포트와 전환형 랜딩페이지로 바로 이어갈 수 있습니다.</p>
+        <p>자가진단으로 부족한 부분을 확인했다면, 키워드·경쟁사 리서치와 진단 리포트, 전환형 랜딩페이지로 바로 이어갈 수 있습니다.</p>
       </div>
       <div class="cta-grid">
+        <article class="cta-card">
+          <span class="cta-tag">크몽 7호 · 키워드·경쟁사 리서치</span>
+          <h3>키워드 경쟁사 분석 실측 리포트</h3>
+          <p class="cta-price">STANDARD <b>2.9만 원</b> · DELUXE <b>6.9만 원</b> · PREMIUM <b>11.9만 원</b></p>
+          <ul class="cta-list">
+            <li>키워드별 노출 상품 수·가격대·리뷰 밀도 실측표</li>
+            <li>경쟁 상품 3~12곳 비교표와 포지션 맵</li>
+            <li>상품명 3안·태그·첫 문단 카피 초안</li>
+            <li>측정일·출처 링크를 남긴 PDF + XLSX</li>
+          </ul>
+          <div class="cta-actions">
+            <a class="btn btn-primary" id="cta-research" href="https://kmong.com/gig/933821" target="_blank" rel="noopener">크몽에서 리서치 보기</a>
+            <span class="muted-link">지어낸 검색량 없이 실측값만 정리합니다</span>
+          </div>
+        </article>
+
         <article class="cta-card">
           <span class="cta-tag">크몽 8호 · 정밀 진단</span>
           <h3>쇼핑몰 SEO·GEO 정밀 진단</h3>
@@ -721,7 +737,7 @@
             <li>실행 순서가 적힌 개선 로드맵 리포트</li>
           </ul>
           <div class="cta-actions">
-            <a class="btn btn-primary" id="cta-diagnosis" href="https://kmong.com/@%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C%ED%94%BD%EC%85%80" target="_blank" rel="noopener">크몽에서 진단 서비스 보기</a>
+            <a class="btn btn-primary" id="cta-diagnosis" href="https://kmong.com/gig/934052" target="_blank" rel="noopener">크몽에서 진단 서비스 보기</a>
             <span class="muted-link">자가진단 결과를 함께 보내주시면 더 정확합니다</span>
           </div>
         </article>
@@ -737,8 +753,8 @@
             <li>GitHub Pages 무료 배포 또는 코드 ZIP 납품</li>
           </ul>
           <div class="cta-actions">
-            <a class="btn btn-primary" id="cta-landing" href="https://msking7693.github.io/kmong-9-sample/" target="_blank" rel="noopener">제작 샘플 보기</a>
-            <a class="muted-link" href="https://kmong.com/@%EC%95%84%EC%B9%B4%EC%9D%B4%EB%B8%8C%ED%94%BD%EC%85%80" target="_blank" rel="noopener">크몽 프로필</a>
+            <a class="btn btn-primary" id="cta-landing" href="https://kmong.com/gig/941269" target="_blank" rel="noopener">크몽에서 제작 서비스 보기</a>
+            <a class="muted-link" href="https://msking7693.github.io/kmong-9-sample/" target="_blank" rel="noopener">제작 샘플 보기</a>
           </div>
         </article>
       </div>
