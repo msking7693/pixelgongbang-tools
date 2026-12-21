@@ -29,7 +29,7 @@ python3 -m http.server 8765        # http://127.0.0.1:8765/index.html
 2026-12-21 크몽 7·8·9호 승인·판매중 전환 후 실제 상품 주소로 연결되어 있습니다.
 - `id="cta-research"` → 크몽 7호 키워드·경쟁사 분석 리서치 `https://kmong.com/gig/933821`
 - `id="cta-diagnosis"` → 크몽 8호 쇼핑몰 SEO·GEO 진단 `https://kmong.com/gig/934052`
-- `id="cta-landing"` → 크몽 9호 원페이지 랜드페이지 제작 `https://kmong.com/gig/941269` (옆 `제작 샘플 보기` 링크는 `https://msking7693.github.io/kmong-9-sample/`)
+- `id="cta-landing"` → 크몽 9호 원페이지 랜딩페이지 제작 `https://kmong.com/gig/941269` (옆 `제작 샘플 보기` 링크는 `https://msking7693.github.io/kmong-9-sample/`)
 
 상품이 내려가거나 번호가 바뀌면 각 버튼의 `href`만 교체하면 됩니다.
 
